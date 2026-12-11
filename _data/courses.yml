@@ -1,0 +1,16 @@
+- name: "DevOps Foundations Day 1: Deploy and Ship Software"
+  description: |
+    You've built an app. Where should you run it? I'll walk you through the trade-offs between hosting it on your
+    own servers and using the cloud. You'll learn how to deploy the app using virtual machines, containers, and
+    serverless functions, and how to choose the right approach for your app.
+  url: "https://www.linkedin.com/learning/devops-foundations-day-1-deploy-and-ship-software?upsellOrderOrigin=default_guest_learning&trk=default_guest_learning"
+  url_label: "LinkedIn Learning · 1h 55m"
+  image: "devops-foundations-day-1.jpg"
+- name: "DevOps Foundations Day 2: Operating and Scaling Production Systems"
+  description: |
+    Your app is in production. What happens when it goes down? I'll show you how to track down the cause of an
+    outage using metrics, logs, and traces. You'll also learn how to manage infrastructure as code, secure your
+    network and data, and automate testing and deployment with a CI/CD pipeline.
+  url: "https://www.linkedin.com/learning/devops-foundations-day-2-operating-and-scaling-production-systems?upsellOrderOrigin=default_guest_learning&trk=default_guest_learning"
+  url_label: "LinkedIn Learning · 5h 57m"
+  image: "devops-foundations-day-2.jpg"

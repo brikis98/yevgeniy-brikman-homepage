@@ -1,0 +1,11 @@
+---
+layout: default
+title: "Yevgeniy Brikman: Courses"
+header_title: Courses
+include_header: courses_header.html
+nav_item: courses
+---
+
+{% for course in site.data.courses %}
+  {% include project-outline.html project=course exclude_divider=forloop.last %}
+{% endfor %}

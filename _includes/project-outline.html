@@ -13,7 +13,7 @@
     <a href="{{ include.project.url }}" target="_blank"
        name="{{ include.project.name | downcase | replace:' ','-' | remove:',' }}"><h{{ header_size }} class="mt0
       mb0">{{ include.project.name }}</h{{ header_size }}></a>
-    <a href="{{ include.project.url }}" target="_blank" class="block h6 mb2">{{ include.project.url }}</a>
+    <a href="{{ include.project.url }}" target="_blank" class="block h6 mb2">{{ include.project.url_label | default: include.project.url }}</a>
     <p class="left-align">{{ include.project.description }}</p>
   </div>
 </div>

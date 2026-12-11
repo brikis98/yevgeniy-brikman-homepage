@@ -5,6 +5,7 @@ url: "https://www.ybrikman.com"
 nav:
   main:
     books: "/books"
+    courses: "/courses"
     blog: "/blog"
     talks: "/speaking"
     work: "/work"
