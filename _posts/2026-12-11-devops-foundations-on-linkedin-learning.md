@@ -18,7 +18,13 @@ Today, I'm happy to announce that my two new video courses on DevOps are now ava
 1. _[DevOps Foundations Day 1: Deploy and Ship Software]({{ page.day_1_url }})_
 1. _[DevOps Foundations Day 2: Operating and Scaling Production Systems]({{ page.day_2_url }})_
 
-These courses cover many of the same topics as my book, _[Fundamentals of DevOps and Software Delivery]({{ site.fundamentals_of_devops_url }})_, which [came out last year](/blog/2025/06/02/fundamentals-of-devops-published/), including app orchestration (VMs, containers/Kubernetes, serverless), infrastructure as code (Terraform/OpenTofu, Packer, Ansible), CI/CD, observability, networking, security, and much more. And as with the book, the idea is to _learn by doing_. Instead of only watching videos, the courses include dozens of hands-on labs which have you writing real code and running real systems.
+These courses cover the exact topics you need to master in the world of GenAI, where the bottleneck is no longer coding, but rather, your ability to:
+
+* Build, test, and deploy software quickly
+* Design systems that are reliable and resilient
+* Secure your systems against AI-powered cybersecurity attacks
+
+Much like my book, _[Fundamentals of DevOps and Software Delivery]({{ site.fundamentals_of_devops_url }})_, these courses will teach you about app orchestration (VMs, containers/Kubernetes, serverless), infrastructure as code (Terraform/OpenTofu, Packer, Ansible), CI/CD, observability, networking, encryption, server hardening, and much more.  And as with the book, the idea is to _learn by doing_. Instead of only watching videos, the courses include dozens of hands-on labs which have you writing real code and running real systems.
 
 So why _two_ courses? And what are Day 1 and Day 2?
 
